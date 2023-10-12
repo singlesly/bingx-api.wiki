@@ -1,5 +1,5 @@
 **!!!! Attention !!!!**  
-Each issue wih label **paid** must be approved by any repository *owner*
+Each issue wih label **paid** must be approved by any repository **owner**  
 If someone create issue and it not approved by owner - issue NOT paid
 
 
