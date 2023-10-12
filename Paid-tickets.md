@@ -1,4 +1,4 @@
-Paid tickets in GitHub are issues that have the "paid" label. Each of these tasks should include information about the ticket price in the description. Once a pull request for the ticket has been merged into the main branch, you are eligible for payment. To receive payment, please contact @devsinglesly on Telegram.
+Paid tickets in GitHub are issues that have the "paid" label. Each of these tasks should include information about the ticket price in the description. Once a pull request for the ticket has been merged into the main branch, you are eligible for payment. To receive payment, please contact [@devsinglesly](https://t.me/devsinglesly) on [Telegram](https://t.me/devsinglesly).
 
 Please note:
 
